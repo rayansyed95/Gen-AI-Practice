@@ -1,0 +1,76 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment and secret files
+.env
+.env.*
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Editor / IDE
+.vscode/
+*.code-workspace
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs and databases
+*.log
+logs/
+*.sqlite3
+*.db
+
+# Python tooling caches
+.python-version
+pip-wheel-metadata/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.tmp/
+
+# Package managers
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+
+# Terraform
+.terraform/
+
+# Compiled objects
+*.o
+*.so
+*.dll
+*.class
+
+# Ignore media or large assets (uncomment if needed)
+# *.mp4
+# *.mov
+# *.avi
